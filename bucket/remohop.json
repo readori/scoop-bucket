@@ -1,17 +1,17 @@
 {
-    "version": "1.0.10",
+    "version": "1.0.11",
     "description": "Lightweight peer-to-peer remote control over an end-to-end encrypted session",
     "homepage": "https://github.com/readori/RemoHop",
     "license": "AGPL-3.0-only",
     "notes": "Release binaries are not code-signed yet, so SmartScreen may warn on first run. Start with: remohop host",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/readori/RemoHop/releases/download/v1.0.10/remohop_windows_amd64.zip",
-            "hash": "69bef1a49b3477fac8ccb4cf2d97f7fd6e230cd841a7067157eac6f6f0d59fa6"
+            "url": "https://github.com/readori/RemoHop/releases/download/v1.0.11/remohop_windows_amd64.zip",
+            "hash": "b886fa21fa37ff881cb6f09756d618ba6be473b1e6556620de5ee002ec321529"
         },
         "arm64": {
-            "url": "https://github.com/readori/RemoHop/releases/download/v1.0.10/remohop_windows_arm64.zip",
-            "hash": "9982e0e8a5e7097e4b80e2300ad7f91748d5d0f0f78b12dbfa1028ca2f2802ff"
+            "url": "https://github.com/readori/RemoHop/releases/download/v1.0.11/remohop_windows_arm64.zip",
+            "hash": "fc4615b9e33e78ec9332b6e194cbad9c04889610006bc1ae935dcedb3e320595"
         }
     },
     "bin": "remohop.exe",
